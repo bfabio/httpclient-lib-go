@@ -29,7 +29,7 @@ func NewClient(doer HTTPDoer) *Client {
 	return &Client{httpDoer: doer}
 }
 
-// defaultClient is used by the package-level functions for backwards compatibility.
+// defaultClient is used by package-level functions for backward compatiblity.
 var defaultClient = NewClient(nil)
 
 // HTTPResponse wraps body, Status and Headers from the http.Response.

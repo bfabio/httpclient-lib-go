@@ -188,7 +188,7 @@ func TestNewClientNil(t *testing.T) {
 	}
 }
 
-// TestNewClientCustomDoer verifies that a custom HTTPDoer is actually used.
+// TestNewClientCustomDoer verifies that custom HTTPDoer is actually used.
 func TestNewClientCustomDoer(t *testing.T) {
 	rec := httptest.NewRecorder()
 	fmt.Fprint(rec, `{"injected":true}`)
